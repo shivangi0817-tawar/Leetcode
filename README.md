@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -207,4 +208,32 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/shivangi0817-tawar/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Binary Search
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
