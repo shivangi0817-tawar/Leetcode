@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0009-palindrome-number) |
 | [0326-power-of-three](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0002-add-two-numbers) |
 | [0326-power-of-three](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0326-power-of-three) |
 ## Tree
 |  |
@@ -236,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
