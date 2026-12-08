@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1710-maximum-units-on-a-truck](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [2256-minimum-average-difference](https://github.com/shivangi0817-tawar/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0724-find-pivot-index](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/shivangi0817-tawar/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Simulation
 |  |
