@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/shivangi0817-tawar/Leetcode/tree/master/0455-assign-cookies) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shivangi0817-tawar/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/shivangi0817-tawar/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
