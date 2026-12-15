@@ -17,7 +17,7 @@ class Solution {
                 int newIndex = (oldIndex + k) % total;
                 int newRow = newIndex / n;
                 int newCol = newIndex % n;
-                                ans.get(newRow).set(newCol, grid[i][j]);
+                ans.get(newRow).set(newCol, grid[i][j]);
             }
         }
 
