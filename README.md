@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3360-stone-removal-game](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3360-stone-removal-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3536-maximum-product-of-two-digits](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Array
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/shivangi0817-tawar/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3536-maximum-product-of-two-digits](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/shivangi0817-tawar/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Queue
 |  |
